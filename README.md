@@ -1,5 +1,5 @@
 # test
-
+```mermaid
 graph TB
     subgraph "Data Sources"
         A[Raw E-commerce Data<br/>Amazon Purchases CSV]
@@ -69,3 +69,4 @@ graph TB
     style L fill:#fce4ec
     style M fill:#fce4ec
     style N fill:#e0f2f1
+```
